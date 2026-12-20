@@ -40,7 +40,12 @@ function Resume() {
             </div>
 
             <div className="resume-actions">
-              <a href="/resume.pdf" download className="btn btn-primary">
+
+              <a
+                href="/resume/SomaSagar_ATS_Resume.pdf"
+                download="somasagar_ATS_resume.pdf"
+                className="btn btn-primary"
+              >
                 Download Resume ↓
               </a>
 
@@ -56,6 +61,7 @@ function Resume() {
               <a href="#contact" className="btn btn-outline">
                 Contact Me
               </a>
+
             </div>
           </div>
 
@@ -107,7 +113,7 @@ function Resume() {
 
       </div>
     </section>
-  )
+  );
 }
 
-export default Resume
+export default Resume;
