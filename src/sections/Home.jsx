@@ -1,7 +1,6 @@
 function Home() {
   return (
     <section id="home" className="hero-section">
-
       <div className="container hero-container">
 
         <div className="hero-content">
@@ -11,19 +10,19 @@ function Home() {
           </span>
 
           <h1>
-          Hello, I'm
-           <br />
-           <span
+            Hello, I'm
+            <br />
+            <span
               className="text-accent"
-              style={{ whiteSpace: 'nowrap' }}
-           >
-            Soma Sagar.
-          </span>
-        <br />
-          I Build Digital
-          <br />
-          Experiences.
-        </h1>
+              style={{ whiteSpace: "nowrap" }}
+            >
+              Soma Sagar.
+            </span>
+            <br />
+            I Build Digital
+            <br />
+            Experiences.
+          </h1>
 
           <p className="hero-description">
             I'm a Python Full Stack Developer passionate about
@@ -37,7 +36,13 @@ function Home() {
               View My Projects →
             </a>
 
-            <a href="#resume" className="btn btn-outline">
+            <a
+              href="/resume/SomaSagar_ATS_Resume.pdf"
+              target="_blank"
+              rel="noreferrer"
+              className="btn btn-outline"
+              download="somasagar_ATS_resume.pdf"
+            >
               Download Resume ↓
             </a>
 
@@ -87,9 +92,8 @@ function Home() {
         </div>
 
       </div>
-
     </section>
-  )
+  );
 }
 
-export default Home
+export default Home;
