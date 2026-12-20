@@ -37,7 +37,7 @@ function Home() {
             </a>
 
             <a
-              href="/public/certificates/images/resume/SomaSagar_ATS_Resume.pdf"
+              href="/resume/SomaSagar_ATS_Resume.pdf"
               download="somasagar_ATS_resume.pdf"
               className="btn btn-outline"
             >
