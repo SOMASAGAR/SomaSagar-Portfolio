@@ -1,0 +1,340 @@
+/* ========================================
+   RESPONSIVE DESIGN
+   PERSONAL PORTFOLIO V2.0
+======================================== */
+
+/* ========================================
+   TABLET & SMALL LAPTOP
+======================================== */
+
+@media (max-width: 1100px) {
+
+  .nav-links {
+    gap: 12px;
+  }
+
+  .nav-links a {
+    font-size: 12px;
+  }
+
+  .hero-container {
+    gap: 30px;
+  }
+
+  .about-container {
+    gap: 35px;
+  }
+
+  .container {
+    width: 92%;
+  }
+}
+
+/* ========================================
+   TABLET
+======================================== */
+
+@media (max-width: 850px) {
+
+  /* NAVBAR */
+
+  .navbar-inner {
+    flex-wrap: wrap;
+    padding: 18px 0;
+    gap: 18px;
+  }
+
+  .nav-links {
+    order: 3;
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  /* HOME & ABOUT */
+
+  .hero-container,
+  .about-container {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-content {
+    text-align: center;
+  }
+
+  .hero-description {
+    margin-inline: auto;
+  }
+
+  .hero-buttons,
+  .hero-socials {
+    justify-content: center;
+  }
+
+  .hero-visual {
+    min-height: 400px;
+    margin-top: 20px;
+  }
+
+  .about-highlights {
+    margin-top: 20px;
+  }
+
+  /* SKILLS */
+
+  .skills-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  /* PROJECTS & EDUCATION */
+
+  .projects-grid,
+  .education-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* RESUME */
+
+  .resume-content {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .resume-intro {
+    padding: 30px;
+  }
+}
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 768px) {
+
+  :root {
+    --section-padding: 70px;
+  }
+
+  /* SECTION HEADINGS */
+
+  .section-heading {
+    margin-bottom: 30px;
+  }
+
+  .section-heading h2 {
+    font-size: 40px;
+  }
+
+  .section-heading p {
+    font-size: 15px;
+  }
+
+  /* CARDS */
+
+  .skill-card,
+  .project-card,
+  .education-card {
+    padding: 25px;
+  }
+
+  /* HERO */
+
+  .hero-content h1 {
+    font-size: clamp(38px, 7vw, 52px);
+  }
+
+  .hero-visual {
+    min-height: 380px;
+  }
+
+  /* RESUME */
+
+  .resume-intro {
+    padding: 25px;
+  }
+
+  .resume-intro h3 {
+    font-size: 26px;
+  }
+
+  .resume-highlight-card {
+    padding: 20px;
+    gap: 15px;
+  }
+
+  .resume-number {
+    font-size: 20px;
+  }
+
+  .resume-highlight-card h4 {
+    font-size: 16px;
+  }
+
+  .resume-highlight-card p {
+    font-size: 13px;
+  }
+
+  .resume-actions {
+    flex-direction: column;
+  }
+
+  .resume-actions .btn {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+/* ========================================
+   SMALL MOBILE
+======================================== */
+
+@media (max-width: 500px) {
+
+  /* NAVBAR */
+
+  .navbar-inner {
+    gap: 15px;
+  }
+
+  .navbar-logo {
+    font-size: 20px;
+  }
+
+  .navbar-cta {
+    padding: 9px 14px;
+    font-size: 12px;
+  }
+
+  .nav-links {
+    gap: 12px;
+  }
+
+  .nav-links a {
+    font-size: 11px;
+  }
+
+  /* HOME */
+
+  .hero-content h1 {
+    font-size: 40px;
+    letter-spacing: -1.5px;
+  }
+
+  .hero-description {
+    font-size: 14px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-buttons .btn {
+    width: 100%;
+  }
+
+  .hero-visual {
+    min-height: 340px;
+    transform: scale(0.85);
+    transform-origin: center center;
+  }
+
+  .circle-one {
+    width: 330px;
+    height: 330px;
+  }
+
+  .circle-two {
+    width: 270px;
+    height: 270px;
+  }
+
+  /* SECTION HEADINGS */
+
+  .section-heading h2 {
+    font-size: 34px;
+  }
+
+  .section-heading p {
+    font-size: 14px;
+  }
+
+  /* ABOUT */
+
+  .about-content h3 {
+    font-size: 24px;
+  }
+
+  /* SKILLS */
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .skill-card h3,
+  .project-card h3 {
+    font-size: 20px;
+  }
+
+  /* PROJECTS & EDUCATION */
+
+  .project-card,
+  .education-card {
+    padding: 20px;
+  }
+
+  .education-card h3 {
+    font-size: 19px;
+  }
+
+  .project-links {
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+
+  /* RESUME */
+
+  .resume-section {
+    padding-block: 60px;
+  }
+
+  .resume-intro {
+    padding: 20px;
+  }
+}
+
+/* ========================================
+   VERY SMALL MOBILE
+======================================== */
+
+@media (max-width: 360px) {
+
+  .hero-content h1 {
+    font-size: 34px;
+  }
+
+  .section-heading h2 {
+    font-size: 30px;
+  }
+
+  .visual-card {
+    width: 260px;
+  }
+
+  .hero-visual {
+    transform: scale(0.75);
+  }
+
+  .navbar-logo {
+    font-size: 18px;
+  }
+
+  .nav-links {
+    gap: 9px;
+  }
+
+  .nav-links a {
+    font-size: 10px;
+  }
+}
