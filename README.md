@@ -1,16 +1,64 @@
-# React + Vite
+# Soma Sagar — Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A personal developer portfolio built with React and Vite to showcase my technical skills, education, certifications, and projects.
 
-Currently, two official plugins are available:
+## 👨‍💻 About Me
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+I am Soma Sagar Kadimpati, a Python Full Stack Developer with a background in Computer Science and Engineering, specializing in Artificial Intelligence and Machine Learning.
 
-## React Compiler
+I enjoy building responsive web applications and practical software solutions.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
 
-## Expanding the Oxlint configuration
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+- Git & GitHub
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## 📂 Portfolio Sections
+
+- Home
+- About
+- Technical Skills
+- Projects
+- Education
+- Certificates
+- Resume
+- Contact
+
+## 🚀 Featured Project
+
+### EntertainmentHub
+
+A full-stack movie and TV review platform.
+
+- Backend: Python, Django
+- Frontend: HTML, CSS, JavaScript
+- Database: PostgreSQL
+
+**Live Project:** https://entertainmenthub-5asn.onrender.com  
+**GitHub:** https://github.com/SOMASAGAR/EntertainmentHub
+
+## 💻 Run Locally
+
+```bash
+git clone https://github.com/SOMASAGAR/SomaSagar-Portfolio.git
+
+cd SomaSagar-Portfolio
+
+npm install
+
+npm run dev
+```
+
+## 📬 Connect With Me
+
+- GitHub: https://github.com/SOMASAGAR
+- LinkedIn: https://www.linkedin.com/in/soma-sagar-kadimpati-5a0a11298/
+- Email: somasaagar2@gmail.com
+
+---
+
+© 2026 Soma Sagar Kadimpati. All rights reserved.
