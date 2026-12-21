@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://soma-sagar-portfolio.vercel.app/sitemap.xml
+Sitemap: https://www.somasagar.in/sitemap.xml
